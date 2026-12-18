@@ -1,0 +1,1 @@
+- Release 3.1.0 (MINOR bump by the owner): gathers 3.0.1 - 3.0.9. No code change in this build.
