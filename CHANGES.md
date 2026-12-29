@@ -1,0 +1,1 @@
+- Number of the release: the same program as 3.6.16. New interface around the profiles, and the rules of DCS Control and VectorXR (3.6.1 to 3.6.16).
